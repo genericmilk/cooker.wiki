@@ -1,4 +1,3 @@
-**Est. Time: 3 mins**
-_Difficulty: Easy_
+**Est. Time: 3 mins - Difficulty: Easy**
 ***
 
