@@ -25,3 +25,16 @@ to the new syntax:
 @cooker('file')
 ```
 where `file` is the filename, so `app.js` or `app.css` if using the default namespace.
+
+### Cooker cook command change - Likelihood of Impact: Low
+Cooker has now changed the `php artisan` command for building resources in favour of a shorter structure.
+
+The new syntax replaces:
+```
+php artisan cooker:cook
+```
+to the new syntax:
+```
+php artisan cook
+```
+with any arguments remaining the same. If you have any scripts in your IDE that fires this command on save, please make adjustments accordingly.
