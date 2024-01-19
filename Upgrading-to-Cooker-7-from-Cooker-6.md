@@ -9,7 +9,7 @@ If you find you are having issues outside what is described here, please open a 
 
 ***
 
-**Cooker embed helper syntax change - Likelihood Of Impact: High**
+###Cooker embed helper syntax change - Likelihood Of Impact: High
 Cooker has now replaced the old syntax for embedding files on a blade file with a new Blade directive based approach.
 
 For the sake of making it easy to see which views in your application are impacted, a new warning will show at the top of your application instead of the file being rendered, making it easy to see where your application needs work.
