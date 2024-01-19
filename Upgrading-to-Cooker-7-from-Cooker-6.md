@@ -26,6 +26,8 @@ to the new syntax:
 ```
 where `file` is the filename, so `app.js` or `app.css` if using the default namespace.
 
+***
+
 ### Cooker cook command change - Likelihood of Impact: Low
 Cooker has now changed the `php artisan` command for building resources in favour of a shorter structure.
 
