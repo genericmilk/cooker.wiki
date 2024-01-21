@@ -28,6 +28,16 @@ where `file` is the filename, so `app.js` or `app.css` if using the default name
 
 ***
 
+### Config changes - Likelihood of Impact: High
+Cooker now requires new additions made to the `config/cooker.php` file in order to support the new functionality.
+
+At the top of the config file, Add the following new parameters:
+```
+'autoRunIntelliPath' => env('COOKER_AUTO_RUN_INTELLI_PATH', true),
+```
+
+***
+
 ### Cooker cook command change - Likelihood of Impact: Low
 Cooker has now changed the `php artisan` command for building resources in favour of a shorter structure.
 
