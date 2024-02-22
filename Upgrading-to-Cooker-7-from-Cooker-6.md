@@ -34,6 +34,7 @@ Cooker now requires new additions made to the `config/cooker.php` file in order 
 At the top of the config file, Add the following new parameters:
 ```
 'autoRunIntelliPath' => env('COOKER_AUTO_RUN_INTELLI_PATH', true),
+'frameworks' => [],
 ```
 
 ***
